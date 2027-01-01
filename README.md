@@ -16,7 +16,7 @@
 - 🏅 **Claude Certificate:** [Verify](https://verify.skilljar.com/c/w7g74aevrgqu)
 
 ### 💼 Portfolio
-- [View My Portfolio Site →](https://phucquiit.vercel.app/)
+- [View My Portfolio Site →](https://quiit.io.vn/)
 
 ### 🛠️ Languages and Tools
 <p align="left">
@@ -62,7 +62,7 @@
   <a href="https://www.facebook.com/iamphucqui/">
     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
   </a>
-  <a href="https://iamphucqui-it-phunong.vercel.app/">
+  <a href="https://quiit.io.vn/">
     <img src="https://img.shields.io/badge/Portfolio-20B2AA?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
 </p>
